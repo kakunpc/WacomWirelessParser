@@ -1,7 +1,7 @@
 # WacomWirelessParser
 
 OpenTabletDriver parser plugin for the Wacom ACK-40401 wireless receiver
-(VID `056A`, PID `0084`), tested with the Intuos CTH-680 (other ACK-40401 tablets such as the CTH-470 are untested).
+(VID `056A`, PID `0084`), tested with the Intuos CTH-680.
 
 OpenTabletDriver does not detect the tablet through the wireless receiver
 out of the box. This plugin parses the receiver's pen reports
